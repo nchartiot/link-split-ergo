@@ -39,13 +39,13 @@
 // |       |  F1 |  F2 |  F3  |  F4  |  F5  |                   |  F6  |  F7   |  F8   |  F9  |  F10  |  F11  |
 // |       |     |     |  UP  |      |      |                   |  +   |  {    |  }    |  &   |   ~   |  F12  |
 // |       |     | LEFT| DOWN | RIGHT|      |                   |  -   |  (    |  )    |  =   |   >   | PSCRN |
-// |       |     |     |      |      |      |        |  |       |  _   |  [    |  ]    |  |   |   <   |   `   |
+// |       |     |     |      |      |      |        |  | BLOAD |  _   |  [    |  ]    |  |   |   <   |   `   |
 //               |     |      |      |      |        |  |       |      |       |       |      |
             bindings = <
 &trans      &kp F1    &kp F2    &kp F3   &kp F4    &kp F5                           &kp F6    &kp F7   &kp F8   &kp F9    &kp F10   &kp F11
 &trans      &trans    &trans    &kp UP   &trans    &trans                           &kp PLUS  &kp LBRC &kp RBRC &kp AMPS  &kp TILDE &kp F12
 &trans      &trans    &kp LEFT  &kp DOWN &kp RIGHT &trans                           &kp MINUS &kp LPAR &kp RPAR &kp EQUAL &kp GT    &kp PSCRN
-&trans      &trans    &trans    &trans   &trans    &trans    &trans          &trans &kp UNDER &kp LBKT &kp RBKT &kp PIPE  &kp LT    &kp GRAVE
+&trans      &trans    &trans    &trans   &trans    &trans    &trans     &bootloader &kp UNDER &kp LBKT &kp RBKT &kp PIPE  &kp LT    &kp GRAVE
                       &trans    &trans   &trans    &trans    &trans          &trans &trans    &trans   &trans   &trans
             >;
 
@@ -56,16 +56,16 @@
             display-name = "Raise";
 
 // ------------------------------------------------------------------------------------------------------------
-// |     |  F1  |  F2  |  F3   |  F4   |  F5  |                |  F6  |  F7  |  F8   |  F9  |  F10  | BLOAD |
+// |     |  F1  |  F2  |  F3   |  F4   |  F5  |                |  F6  |  F7  |  F8   |  F9  |  F10  |       |
 // |     | BT1  | BT2  |  BT3  |  BT4  |  BT5 |                | PGUP | HOME |   ^   | END  |  INS  |  DEL  |
 // |     |      |      |       |       |      |                | PGDN |   <- |   v   | ->   |       |       |
-// |     |BTCLR |      |       |       |      |      |  |      | CAPS |      |  PREV | NEXT |  PSCR |       |
+// |     |BTCLR |      |       |       |      |BLOAD |  |      | CAPS |      |  PREV | NEXT |  PSCR |       |
 //              |      |       |       |      |      |  |      |      |      |       |      |
             bindings = <
-&trans &kp F1          &kp F2          &kp F3          &kp F4          &kp F5                      &kp F6     &kp F7     &kp F8       &kp F9      &kp F10   &bootloader
+&trans &kp F1          &kp F2          &kp F3          &kp F4          &kp F5                      &kp F6     &kp F7     &kp F8       &kp F9      &kp F10   &trans
 &trans &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bt BT_SEL 4                &kp PGUP   &kp HOME   &kp UP       &kp END     &kp INS   &kp DEL
 &trans &trans          &trans          &trans          &trans          &trans                      &kp PGDN   &kp LEFT   &kp DOWN     &kp RIGHT   &trans    &trans
-&trans &bt BT_CLR      &trans          &trans          &trans          &trans       &trans  &trans &kp CAPS   &trans     &kp C_PREV   &kp C_NEXT  &kp PSCRN &trans
+&trans &bt BT_CLR      &trans          &trans          &trans          &trans  &bootloader &trans &kp CAPS   &trans     &kp C_PREV   &kp C_NEXT  &kp PSCRN &trans
                        &trans          &trans          &trans          &trans       &trans  &trans &trans     &trans     &trans       &trans
             >;
 
